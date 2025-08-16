@@ -1,0 +1,36 @@
+name: sign_in
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.5
+  http: ^1.2.1
+  shared_preferences: ^2.5.3
+  image_picker: ^1.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/welcome.png
+    - assets/images/avatar_placeholder.png
+    - assets/images/doctor.png
+    - assets/images/institute_admin.png
+    - assets/images/medichive_admin.jpg
+    - assets/images/lab_admin.jpg
+    - assets/images/stethoscope.png
+    - assets/images/patient.png
+    
+
+    
